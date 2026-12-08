@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pleamar · Altura del río, mareas y viento en el Delta</title>
+  <meta name="description" content="App para Android con la altura del río, el pronóstico, las mareas y el viento en San Fernando, Tigre y todo el Delta del Paraná. Avisos antes de que el agua llegue a tu muelle.">
+  <link rel="icon" href="img/icono-192.png">
+  <link rel="apple-touch-icon" href="img/icono-192.png">
+  <meta property="og:title" content="Pleamar · Altura del río en el Delta">
+  <meta property="og:description" content="La altura del río, el pronóstico, las mareas y el viento en San Fernando, Tigre y todo el Delta.">
+  <meta property="og:image" content="https://lukeverde.github.io/pleamar/img/portada.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#06111c">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="ancho">
+      <a class="logo" href="./"><img src="img/icono-192.png" alt="">Pleamar</a>
+      <nav><a href="#funciones">Funciones</a><a href="#fuentes">Fuentes</a><a href="fundadores.html">Fundadores</a><a class="boton boton--chico" href="https://pleamar-2xa.pages.dev/">Abrir la app</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="heroe">
+      <div class="ancho">
+        <div>
+          <h1>La altura del río en el Delta, en tu teléfono</h1>
+          <p class="lema">Pleamar junta la medición del río, el pronóstico del INA, las mareas y el viento de San Fernando, Tigre y todo el Delta. Y te avisa antes de que el agua llegue a tu muelle.</p>
+          <div class="acciones">
+            <a class="boton" href="https://pleamar-2xa.pages.dev/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Usala en el navegador</span></a>
+            <a class="boton" data-enlace="play" data-pronto="Muy pronto en Google Play" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3 13.9 12l-9.3 9.7c-.4-.2-.6-.7-.6-1.2V3.5c0-.5.2-1 .6-1.2zm10.4 10.8 2.4 2.5-10.6 6 8.2-8.5zm3.7-4.7 2.5 1.4c.9.5.9 1.9 0 2.4l-2.5 1.4-2.7-2.8 2.7-2.4zM6.8 2.4l10.6 6-2.4 2.5-8.2-8.5z"/></svg><span>Bajala de Google Play</span></a>
+            <a class="boton boton--sec" href="fundadores.html"><span>Sumate como fundador</span></a>
+          </div>
+        </div>
+        <div class="tel"><img src="img/pantalla-ahora.jpg" alt="Pleamar mostrando la altura del río en San Fernando, la tendencia, el máximo previsto y el dibujo del muelle" width="540" height="1080"></div>
+      </div>
+      <svg class="olas" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#3a9ff0" stroke-linecap="round"><path d="M0 50 C 150 20 300 20 450 50 S 750 80 900 50 S 1200 20 1350 50" stroke-width="2" stroke-opacity=".35"/><path d="M0 95 C 150 65 300 65 450 95 S 750 125 900 95 S 1200 65 1350 95" stroke-width="2" stroke-opacity=".18"/></g></svg>
+    </div>
+
+    <section id="funciones">
+      <div class="ancho">
+        <h2>Todo lo que mirás antes de salir al río</h2>
+        <p class="intro">Pensada para quienes viven, trabajan o navegan en las islas y en la costa del Río de la Plata.</p>
+        <ul class="funciones">
+          <li><svg viewBox="0 0 24 24"><path d="M3 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 3 2"/><path d="M12 3v8M9 6l3-3 3 3"/></svg><h3>La altura, al minuto</h3><p>Mareógrafo del SHN y escalas del INA en 19 estaciones, con la tendencia en centímetros por hora.</p></li>
+          <li><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><h3>Avisos para tu muelle</h3><p>Revisa el pronóstico en segundo plano y te avisa si el agua va a llegar, si hay nivel de alerta o un aviso del SHN.</p></li>
+          <li><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 5-7 4 4"/></svg><h3>Pronóstico del INA</h3><p>Lo medido, lo pronosticado con su rango probable y la marea astronómica en un solo gráfico.</p></li>
+          <li><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><h3>Calendario de mareas</h3><p>Treinta días de pleamares y bajamares, con fases de la luna, mareas vivas y horario del sol.</p></li>
+          <li><svg viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/></svg><h3>Viento hora por hora</h3><p>Dirección e intensidad en nudos y km/h para cada estación.</p></li>
+          <li><svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><h3>Compartila</h3><p>Una imagen con la altura y las próximas mareas, lista para el grupo de vecinos.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="banda" aria-label="Capturas de pantalla">
+      <div class="ancho">
+        <div class="capturas">
+          <img src="img/captura-altura.jpg" alt="La altura del río al minuto" width="540" height="960">
+          <img src="img/captura-avisos.jpg" alt="Aviso cuando el agua va a llegar al muelle" width="540" height="960">
+          <img src="img/captura-calendario.jpg" alt="Calendario de mareas a 30 días" width="540" height="960">
+          <img src="img/captura-compartir.jpg" alt="Imagen para compartir la altura del río" width="540" height="960">
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="ancho fundadores">
+        <div>
+          <h2>Los primeros 100 son fundadores</h2>
+          <p class="intro" style="margin:0">Usan todas las funciones sin publicidad y, cuando llegue la versión Premium, la tienen de por vida sin costo.</p>
+        </div>
+        <a class="boton" href="fundadores.html"><span>Quiero ser fundador</span></a>
+      </div>
+    </section>
+
+    <section id="fuentes" class="banda">
+      <div class="ancho">
+        <h2>De dónde salen los datos</h2>
+        <p class="intro">Pleamar es una app independiente: no pertenece al INA, al Servicio de Hidrografía Naval, a la Prefectura Naval Argentina ni a ningún organismo público, y no los representa. Muestra lo que esos organismos publican. Ante una emergencia, seguí siempre las indicaciones de Prefectura y de Defensa Civil.</p>
+        <div class="fuentes">
+          <div><b>INA · Instituto Nacional del Agua</b><span>Mediciones, niveles de alerta y pronóstico del Sistema de Alerta Hidrológico. <a href="https://alerta.ina.gob.ar" rel="noopener">alerta.ina.gob.ar</a></span></div>
+          <div><b>SHN · Servicio de Hidrografía Naval</b><span>Mareógrafos, pronóstico mareológico, avisos y tablas de marea. <a href="https://www.hidro.gob.ar" rel="noopener">hidro.gob.ar</a></span></div>
+          <div><b>Prefectura Naval Argentina</b><span>Lecturas de escalas hidrométricas, publicadas por el INA.</span></div>
+          <div><b>MET Norway</b><span>Pronóstico de viento, temperatura y presión (licencia CC BY 4.0). <a href="https://api.met.no" rel="noopener">api.met.no</a></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="ancho">
+      <span>Pleamar · hecha en el Delta por Innovar Consulting · <a href="mailto:info@innovarconsulting.com.ar">info@innovarconsulting.com.ar</a></span>
+      <span><a href="privacidad.html">Política de privacidad</a> · <a href="fundadores.html">Fundadores</a></span>
+    </div>
+  </footer>
+  <script src="enlaces.js"></script>
+</body>
+</html>
