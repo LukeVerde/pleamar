@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · Pleamar</title>
+  <meta name="description" content="Cómo se guardan las preferencias y cómo funcionan las notificaciones opcionales de Pleamar.">
+  <link rel="icon" href="img/icono-192.png">
+  <meta name="theme-color" content="#062029">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="ancho">
+      <a class="logo" href="./"><img src="img/icono-192.png" alt="">Pleamar</a>
+      <nav><a href="./">Inicio</a><a href="prueba.html">Probar en Android</a></nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="estrecho">
+      <h1>Política de privacidad</h1>
+      <p class="fecha">Vigente desde el 25 de diciembre de 2026 · Pleamar 1.9</p>
+
+      <p>Pleamar es una app desarrollada por <strong>Innovar Consulting</strong>, responsable de esta política.</p>
+
+      <p>Pleamar no tiene publicidad ni analítica, y se puede usar sin crear una cuenta. La ubicación se procesa en tu dispositivo.</p>
+
+      <h2>Qué se guarda en tu teléfono</h2>
+      <ul>
+        <li>La estación elegida, tus favoritas, la altura de tu muelle, de tu calle y de tu casa, cómo usás el río, los datos de tu embarcación, los avisos que configures y la estación y los datos que elegiste para cada widget.</li>
+        <li>Los últimos datos descargados, para poder mostrarlos sin conexión.</li>
+        <li>La fecha en que empezaron tus días de Premium gratis, si tenés Premium y, si creaste una cuenta, tu correo y la sesión abierta.</li>
+      </ul>
+      <p>En la versión web, los avisos con la página cerrada requieren guardar la regla en Cloudflare. Si tenés activada la copia de seguridad de Android, Google puede guardar esas preferencias en tu cuenta para restaurarlas en otro teléfono; esa copia la maneja Google y Pleamar no tiene acceso a ella.</p>
+
+      <h2>Tu cuenta (opcional)</h2>
+      <p>Si creás una cuenta, guardamos en Cloudflare D1 tu correo, la fecha en que la creaste, cuándo empezaron tus días gratis y si tiene acceso Premium. También guardamos tu configuración: favoritas, tu perfil, las alturas que marcaste, los datos de tu embarcación, tus alertas y tus preferencias de la app. Sirve para que todo eso te siga a otro teléfono. No incluye tu ubicación.</p>
+      <p><strong>Tu contraseña no sale de tu dispositivo.</strong> Se envía una clave calculada a partir de ella y guardamos sólo una huella que no permite reconstruirla. Lo mismo vale para el código de recuperación. Usamos la dirección IP para frenar intentos repetidos y no la guardamos.</p>
+      <p><strong>Si entrás con Google</strong>, Google nos confirma tu correo y un identificador de tu cuenta, y guardamos sólo esos dos datos. No recibimos tu contraseña ni accedemos a tu Gmail, tus contactos o tus archivos.</p>
+      <p>No usamos tu correo para publicidad ni lo compartimos. Podés borrarla desde <strong>Más opciones → Tu cuenta</strong> o siguiendo <a href="cuenta.html">estos pasos</a>.</p>
+
+      <h2>Calles que informan los vecinos</h2>
+      <p>Si tenés una cuenta, podés informar que una calle se inunda y a qué altura del río. Guardamos con tu cuenta la cuadra (por ejemplo, «Lavalle al 500»), nunca el número de puerta, junto con la altura y la fecha.</p>
+      <p>Los demás ven una calle sólo cuando coinciden al menos 3 vecinos. Ven la cuadra, la altura y cuántas personas la informaron, nunca quiénes. Podés quitar tus informes cuando quieras y se borran con tu cuenta. Los informes dejan de contar a los dos años.</p>
+
+      <h2>Comentarios</h2>
+      <p>Si nos mandás un comentario desde la app, guardamos en Cloudflare D1 lo que escribiste, la fecha, la versión de la app y la estación que estabas viendo. Si tenés la sesión abierta, queda unido a tu cuenta. El correo es opcional y lo usamos sólo para responderte.</p>
+      <p>Los comentarios los lee quien administra Pleamar y no se publican. Se borran al año, o antes si borrás tu cuenta o nos lo pedís por correo.</p>
+
+      <h2>Ubicación</h2>
+      <p>Si tocás el botón de ubicación, Pleamar pide tu ubicación aproximada para ordenar las estaciones y las calles informadas por distancia y elegir la estación más cercana. El cálculo se hace en el teléfono: <strong>tu ubicación no se envía a nadie</strong>. El pronóstico del viento se pide con las coordenadas fijas de cada estación, no con las tuyas. Podés negar o quitar el permiso cuando quieras; la app sigue funcionando.</p>
+
+      <h2>Notificaciones y tareas en segundo plano</h2>
+      <p>Si activás los avisos, Android ejecuta cada media hora, aproximadamente, una tarea que consulta la altura, el pronóstico y el viento de las estaciones que configuraste y te muestra una notificación si corresponde. Los widgets se actualizan del mismo modo. Esas tareas sólo descargan datos públicos; no envían información tuya.</p>
+      <p><strong>Avisos inmediatos.</strong> En Android usamos Firebase Cloud Messaging, de Google, para que el teléfono revise el río apenas cambia. Al activar un aviso, Firebase le asigna al teléfono un identificador de instalación y lo suscribe a las estaciones que vigilás. Cuando algo cambia en una de ellas, mandamos la misma señal a todos los teléfonos suscriptos, y cada uno decide si te avisa. Google recibe ese identificador y las estaciones, pero no tus alturas ni tus alertas. No usamos las estadísticas de Firebase. Si apagás todos los avisos, el identificador se borra.</p>
+
+      <p>Si activás Web Push, Pleamar guarda en Cloudflare D1 la suscripción del navegador, un identificador seudónimo, la estación, las alertas que elegiste (alturas, nombre, mareas y viento), tu horario sin sonido y el estado del último aviso. El servicio push del navegador gestiona la entrega cifrada. El servidor usa estos datos para comprobar las alturas y evitar avisos duplicados.</p>
+      <p>Si autorizás publicar tu umbral, otras personas podrán ver esa altura como referencia para la estación. Para retirar el aporte, desmarcá la opción y guardá. Si compartís un enlace de alerta, cualquiera que lo reciba podrá ver la estación y la altura.</p>
+      <p>Para borrar cada regla, elegí la estación, abrí Alertas y apagá «También con Pleamar cerrado» antes de borrar los datos del navegador. También se elimina la regla cuando el servicio informa que la suscripción venció.</p>
+      <h2>Compras</h2>
+      <p>Si comprás Premium, el pago lo procesa Google Play con tu cuenta de Google. Google no le pasa a Pleamar tu nombre, tu correo ni los datos de tu tarjeta. La app sólo le pregunta a Google Play si hay una compra activa y guarda la respuesta en tu teléfono.</p>
+
+      <h2>Servicios externos</h2>
+      <p>La app descarga datos públicos de estos servicios. Los pedidos no llevan datos personales; como cualquier conexión a internet, el servidor que responde ve la dirección IP desde la que se hace el pedido.</p>
+      <ul>
+        <li>Instituto Nacional del Agua (alerta.ina.gob.ar)</li>
+        <li>Servicio de Hidrografía Naval (hidro.gob.ar)</li>
+        <li>MET Norway (api.met.no)</li>
+        <li>Firebase Cloud Messaging, avisos inmediatos en Android (Google)</li>
+        <li>Google, sólo si elegís «Continuar con Google»</li>
+        <li>Aviation Weather Center, viento medido en aeropuertos (aviationweather.gov)</li>
+        <li>Georef, listado oficial de calles (apis.datos.gob.ar). Sólo se consulta cuando informás una calle: recibe el nombre y la cuadra que buscás.</li>
+      </ul>
+
+      <h2>Compartir</h2>
+      <p>Cuando compartís la altura del río, la app arma una imagen en tu teléfono y abre el menú de compartir de Android. Vos elegís a quién mandarla; Pleamar no la guarda ni la envía por su cuenta. Lo mismo pasa si usás una foto tuya: la altura se agrega en tu teléfono y la foto no se sube a ningún servidor.</p>
+      <p>En Android también podés sacar la foto desde Pleamar, con la cámara del teléfono. Esa foto queda en una carpeta de la app, dentro de tu teléfono, y se borra sola la primera vez que abrís Pleamar después de 24 horas. También se borra si desinstalás la app. Las fotos de tu galería quedan como están.</p>
+
+      <h2>Prueba cerrada</h2>
+      <p>Si te sumás al grupo de Google para probar la app, Google le muestra al administrador del grupo la dirección de correo de tu cuenta. Se usa sólo para darte acceso a la prueba. No se comparte con nadie. Podés salir del grupo cuando quieras.</p>
+
+      <h2>Menores</h2>
+      <p>Pleamar no está dirigida a menores de 13 años.</p>
+
+      <h2>Cambios</h2>
+      <p>Si una versión futura incorpora publicidad u otro uso de datos, esta política se actualiza antes de publicar esa versión y la fecha de arriba cambia.</p>
+
+      <h2>Contacto</h2>
+      <p>Por consultas sobre privacidad o sobre la app, escribinos a <a href="mailto:info@innovarconsulting.com.ar">info@innovarconsulting.com.ar</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="ancho">
+      <span>Pleamar · app independiente, sin afiliación con el INA, el SHN ni la Prefectura Naval</span>
+      <span><a href="./">Inicio</a></span>
+    </div>
+  </footer>
+</body>
+</html>
